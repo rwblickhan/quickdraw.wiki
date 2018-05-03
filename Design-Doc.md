@@ -1,4 +1,5 @@
-QUICKDRAW is going to be a game somewhat similar to skribbl.io, but the key difference here is that we will have _two_ players drawing at one time, and the guessing players vote on which player drew it better; this should encourage players to (try to) draw better.
+QUICKDRAW is a competitive drawing game, somewhat similar in mechanics to skribbl.io albeit with a very different focus.
+Two players will compete to draw a given word as quickly as possible, with the other players trying to guess what the word in question is and vote which player drew it better.
 
 Additional notes/ideas:
 * Instead of a name each player will have a (hand drawn) avatar.
